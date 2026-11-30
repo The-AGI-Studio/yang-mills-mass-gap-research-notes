@@ -173,6 +173,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   A finite transfer certificate gives an exponential depth bound at every length and with any positive final weight.\
   The transfer has 32 states at width five. Width-independent and continuum estimates remain open.
 
+- [Why a failed comparison test can coexist with decay](why-a-sufficient-comparison-can-fail.md)\
+  Gives three exact values showing that the stated sufficient matrix test fails while the chosen direct influence decays.\
+  The three values concern the same four-layer model. The all-length estimate is given separately.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\

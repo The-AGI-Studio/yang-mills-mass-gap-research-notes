@@ -113,3 +113,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Lean reproduced all 20 layer maxima and rejected the width-five terminal floor.
 - [Cycle 54. Boundary influence at every length in the width-five slab](notes/width-five-transfer-decay-at-every-length.md)\
   An 18-layer exact certificate gives the envelope 8(3/50)^d with every later weight retained. The bound fixes width five and strength one half.
+- [Cycle 55. Why a failed comparison test can coexist with decay](notes/why-a-sufficient-comparison-can-fail.md)\
+  In the same four-layer slab the comparison lower bound is 1.002194151, while the directly measured influence falls by more than a factor of 5,000.
