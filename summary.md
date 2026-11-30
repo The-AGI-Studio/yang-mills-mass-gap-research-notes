@@ -62,3 +62,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Lean checked the wider slab comparison and rejected extending the interior bound to the boundary example.
 - [Cycle 30. Test uniform decay in the wider slab](cycle-30.md)\
   Three-layer steps gave a uniform rate. The covariance change stayed large after cross-section weights were removed.
+- [Cycle 31. Ask Lean to check the three-layer comparison](cycle-31.md)\
+  Lean checked the three-layer comparison at three parameter values and rejected extending the weighted bound to the control.
