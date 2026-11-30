@@ -185,6 +185,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   One conjectural inequality with a width-independent prefactor, with a local coupling criterion that would suffice.\
   The conjecture concerns a fixed binary gauge slab in lattice units. The continuum construction and its spectrum remain separate.
 
+- [Starting-column influence at width eight](starting-column-influence-at-width-eight.md)\
+  An exact width-eight grid separates the measured effect into each starting-column contribution.\
+  The absolute profile passes on the finite grid. Decay relative to the central contribution fails as the influence spreads sideways.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\
