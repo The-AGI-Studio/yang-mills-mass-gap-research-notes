@@ -52,3 +52,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   An exponential bound survived tuning in the narrow three-dimensional slab. The side-face differences had zero covariance.
 - [Cycle 25. Ask Lean to check the slab](cycle-25.md)\
   Lean checked the transfer arithmetic and the three-cube error. It rejected transplanting the torus-style floor.
+- [Cycle 26. Move the plaquettes into the slab interior](cycle-26.md)\
+  The decay bound held with an outer cube on each side. Removing both outer cubes broke it in a matched control.
