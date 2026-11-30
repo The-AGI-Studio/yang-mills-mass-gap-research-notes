@@ -56,3 +56,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The decay bound held with an outer cube on each side. Removing both outer cubes broke it in a matched control.
 - [Cycle 27. Ask Lean to compare interior and boundary pairs](cycle-27.md)\
   Lean checked both exact errors and rejected applying the interior threshold to the boundary example.
+- [Cycle 28. Widen the slab to two cubes across](cycle-28.md)\
+  All 7,776 interior comparisons fit the bound. The matched boundary example exceeded it.
