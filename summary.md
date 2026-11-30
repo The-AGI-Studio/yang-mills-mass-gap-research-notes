@@ -68,3 +68,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Lean checked 48 matrix entries at three parameter values. It rejected extending the weighted bound to the control.
 - [Cycle 32. Widen the slab to three cubes across](cycle-32.md)\
   The same argument gives a factor of 63/64 per three layers. Reusing the width-two constant fails, and removing the weights leaves a persistent error.
+- [Cycle 33. Ask Lean to check the width-three comparison](cycle-33.md)\
+  Lean checked 192 entries at three parameter values, the failed width-two constant and the failing control without cross-section weights.
