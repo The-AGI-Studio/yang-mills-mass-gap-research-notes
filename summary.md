@@ -97,3 +97,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Whole-layer row bounds rise to 0.796 at width four. Two-column blocks exceed one with equal weights and stay below 0.91 with the tested weights.
 - [Cycle 45. Lean checks the slab width comparison](cycle-45.md)\
   Lean recomputed the shared failing row and checked the two weighted tables, both below 0.91. Reversing the failing-row inequality was rejected.
+- [Cycle 47. Two-column block comparisons at widths five and six](cycle-47.md)\
+  Every positive weighting of the tested common comparison matrix exceeds one at both widths. Changing the partition or comparison remains open.
