@@ -16,6 +16,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 2. From a correlation bound to physical time](cycle-02.md)
 - [Cycle 3. Compact time windows survive refinement](cycle-03.md)
 - [Cycle 4. The stress-tensor trace at short and long times](cycle-04.md)
+- [Cycle 5. A late-time ratio test for a common gap](cycle-05.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.
