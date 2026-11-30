@@ -169,6 +169,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   Reconstructs 46 conditional-law witnesses and the 12 weighted rows for the all-positive start.\
   Other starts are covered by the separate exact enumeration.
 
+- [Boundary influence at every length in the width-five slab](width-five-transfer-decay-at-every-length.md)\
+  A finite transfer certificate gives an exponential depth bound at every length and with any positive final weight.\
+  The transfer has 32 states at width five. Width-independent and continuum estimates remain open.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\

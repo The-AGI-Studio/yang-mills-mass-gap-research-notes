@@ -111,3 +111,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   At width five the largest influence fell from 0.067546292 to 0.000012731 despite the failed comparison condition.
 - [Cycle 53. Lean check of direct boundary influence](notes/formal-check-of-direct-boundary-influence.md)\
   Lean reproduced all 20 layer maxima and rejected the width-five terminal floor.
+- [Cycle 54. Boundary influence at every length in the width-five slab](notes/width-five-transfer-decay-at-every-length.md)\
+  An 18-layer exact certificate gives the envelope 8(3/50)^d with every later weight retained. The bound fixes width five and strength one half.
