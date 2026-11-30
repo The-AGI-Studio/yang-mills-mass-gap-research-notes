@@ -20,6 +20,8 @@ in layer order, with the left, middle and right block in each layer, satisfies
 ```math
 C_s v\geq r v,\qquad r=\frac{24595916}{24542067}>1.
 ```
+The matrix inequality is established by evaluating exact conditional probabilities for all 32 starting sections and checking 12 rational inequalities per section. The argument below proves what follows from that computation. The [hand certificate for the all-positive section](fixed-start-hand-certificate.md) gives a concrete pair of outside assignments for every nonzero entry used in its 12 row inequalities, including the two normalizing sums and the total-variation numerator. It therefore lets a reader check one complete section without running the program. No symmetry reducing the other 31 sections to this one is established here. Those 372 further row inequalities remain an exhaustive exact computation and would have to be listed with the same data for a complete software-free check of the all-section premise.
+
 The minimum quotient equals $`r`$ at the ninth block for all 32 sections. Thus every positive weighting of each $`C_s`$ has a largest weighted row of at least about 1.002194. To see this, at a coordinate minimizing the ratio of any new weight to the corresponding entry of $`v`$, use the same nonnegative matrix comparison as in the [common-matrix calculation](../cycle-47.md#exact-bounds).
 
 ## The hypothesis that fails

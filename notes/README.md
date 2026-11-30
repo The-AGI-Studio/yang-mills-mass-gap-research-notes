@@ -165,6 +165,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   Computes the transfer weights independently in Lean and matches the exact finite table.\
   The check uses the Lean compiled evaluator and the stated four-layer models.
 
+- [A hand certificate for one fixed starting section](fixed-start-hand-certificate.md)\
+  Reconstructs 46 conditional-law witnesses and the 12 weighted rows for the all-positive start.\
+  Other starts are covered by the separate exact enumeration.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\
