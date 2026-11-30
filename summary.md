@@ -54,3 +54,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Lean checked the transfer arithmetic and the three-cube error. It rejected transplanting the torus-style floor.
 - [Cycle 26. Move the plaquettes into the slab interior](cycle-26.md)\
   The decay bound held with an outer cube on each side. Removing both outer cubes broke it in a matched control.
+- [Cycle 27. Ask Lean to compare interior and boundary pairs](cycle-27.md)\
+  Lean checked both exact errors and rejected applying the interior threshold to the boundary example.
