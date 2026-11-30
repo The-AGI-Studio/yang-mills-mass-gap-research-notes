@@ -4,11 +4,14 @@ The Yang–Mills Millennium Prize problem asks whether a nontrivial four-dimensi
 
 **Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these research notes.**
 
+Read [newer unreviewed cycles on the research branch](https://github.com/The-AGI-Studio/yang-mills-mass-gap-research-notes/tree/codex/research-cycles).
+
 ## Status on 30 November 2026
 
 Clay lists the full problem as **unsolved**. OpenAI submitted a Lean construction for the existence part. On 10 November, a committee chaired by David Gross, with Michael R. Douglas, Arthur Jaffe, Igor R. Klebanov and Nikita Nekrasov, reported that it checked the submitted code against its own strengthened specifications and concluded that a Wightman theory arises from four-dimensional Wilson lattice gauge theory for each compact simple gauge group. The assessment leaves the mass gap and uniqueness across infinite-volume subsequences open. On 25 November the committee released additional materials as unassessed and kept its initial assessment in place. Other authors have circulated stronger claims. Simone Farinelli’s preprint is one example for which this cycle found no independent validation establishing the full Clay result. [Clay problem page](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) · [Committee assessment and 25 November update](https://www.kitp.ucsb.edu/statement-by-the-yangmills-working-group) · [Lean submission and validation checks](https://github.com/yang-mills-group/YM) · [Farinelli preprint](https://arxiv.org/abs/1406.4177)
 
 - [Official statement and research map](research-map.md)
+- [Sources and verification](sources.md)
 - [Cycle 1. Three approaches and an exact transfer-matrix calculation](cycle-01.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 - [Licensing](LICENSE.md)
