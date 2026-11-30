@@ -20,3 +20,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Each probe returned about 0.289 on its own. Their difference returned 0.875 and failed the 0.75 threshold.
 - [Cycle 9. Give the test exact cross-correlations](cycle-09.md)\
   Measurements with an absolute tolerance could still hide the slow mode. The exact matrix test exposed it using one time step.
+- [Cycle 10. Compare two coupling conventions](cycle-10.md)\
+  For four-dimensional SU(2), the strong-coupling estimate needs the assessed inverse coupling below 1/12. The continuum tuning eventually exceeds it.
