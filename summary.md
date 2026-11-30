@@ -76,3 +76,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Lean checked the exact local increase, the larger retained fraction and the independent-strip comparison.
 - [Cycle 36. Sum the effects of single plaquette flips](cycle-36.md)\
   At low strength the one-layer sum is bounded by 20/63 at every width. It reached 1.108057 at width five and strength 31/32.
+- [Cycle 37. Lean checks the single-flip influence sums](cycle-37.md)\
+  Lean checked the exact weak row and the strong sum above 11/10, and rejected the claim that the strong sum is below one.

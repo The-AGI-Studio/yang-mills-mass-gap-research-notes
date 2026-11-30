@@ -50,6 +50,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 34. Compare one plaquette with the whole section](cycle-34.md)
 - [Cycle 35. Lean checks local influence across widths](cycle-35.md)
 - [Cycle 36. Sum the effects of single plaquette flips](cycle-36.md)
+- [Cycle 37. Lean checks the single-flip influence sums](cycle-37.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.
