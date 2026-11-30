@@ -50,3 +50,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Lean checked the factorization, cancellation and exact comparison. It rejected requiring the tuned example to meet the fixed-strength bound.
 - [Cycle 24. Test local plaquettes in an open slab](cycle-24.md)\
   An exponential bound survived tuning in the narrow three-dimensional slab. The side-face differences had zero covariance.
+- [Cycle 25. Ask Lean to check the slab](cycle-25.md)\
+  Lean checked the transfer arithmetic and the three-cube error. It rejected transplanting the torus-style floor.
