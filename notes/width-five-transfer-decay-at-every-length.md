@@ -2,7 +2,7 @@
 
 We tested whether changing the starting signs still has a rapidly shrinking effect when the slab is made arbitrarily long. In this width-five model, an exact calculation on 18 layers gives a decay bound that works however many layers follow the square we measure. The bound applies to this fixed-width lattice model and leaves width-independent decay and the continuum Yang–Mills problem open.
 
-30 November 2026. **Exact finite certificate with a written derivation.** [Four-layer observations](direct-boundary-influence.md) · [Reproduce the certificate](../computations/width_five_transfer_decay.py)
+30 November 2026. **Exact finite certificate with a written derivation.** The every-length argument awaits independent review. [Four-layer observations](direct-boundary-influence.md) · [Reproduce the certificate](../computations/width_five_transfer_decay.py)
 
 ## 1. Statement and normalization
 
