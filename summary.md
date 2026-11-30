@@ -86,3 +86,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   The joint law gives width- and length-uniform decay at weak strength. At strength 1/2 the comparison condition first fails at width two and length four.
 - [Cycle 41. Lean checks the joint slab comparison](cycle-41.md)\
   Lean checked positive-vector certificates for all twenty rectangles through eight cubes and rejected contraction for the two-by-four control.
+- [Cycle 42. Update a whole slab layer at once](cycle-42.md)\
+  The two-by-four slab contracts under five-sign layer updates with row sum about 0.586. Single-plaquette updates still fail on the same law.
