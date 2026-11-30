@@ -90,3 +90,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   The two-by-four slab contracts under five-sign layer updates with row sum about 0.586. Single-plaquette updates still fail on the same law.
 - [Cycle 43. Lean checks the slab block comparison](cycle-43.md)\
   Lean checked the exact row bound and zero-strength control. It rejected the assertion that the row bound reaches one.
+- [Cycle 44. Compare two block sizes as the slab widens](cycle-44.md)\
+  Whole-layer row bounds rise to 0.796 at width four. Two-column blocks exceed one with equal weights and stay below 0.91 with the tested weights.
