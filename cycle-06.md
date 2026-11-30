@@ -6,7 +6,7 @@
 
 ## The inequality in a reconstructed phase
 
-The committee assessment has two distinct steps. Equation (12) decomposes the mixed continuum correlations into component correlations indexed by characters $`\xi`$ with measure $`\nu`$. Theorem 6.1 reconstructs the component theories. For the centered stress-tensor trace from Cycle 4, keep the centering within each component and write $`v_\xi`$ for its reflected state. Use this notation for components in which the centered correlation is defined. [Committee assessment, section 6.1 and Theorem 6.1](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=8)
+The committee assessment has two distinct steps. Equation (12) decomposes the mixed continuum correlations into component correlations indexed by characters $`\xi`$ with measure $`\nu`$. Theorem 6.1 reconstructs the component theories. For the stress-tensor trace from Cycle 4, center within each component and write $`v_\xi`$ for the state obtained by smearing that centered trace in positive Euclidean time. Reflection enters the reconstructed inner product. Use this notation for components in which the centered correlation is defined. [Committee assessment, section 6.1 and Theorem 6.1](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=8)
 
 For a physical block $`\tau>0`$ and time $`t\ge0`$, put $`w_\xi=e^{-tH_\xi/2}v_\xi`$ and $`C_\xi(t)=\|w_\xi\|^2`$. Positivity of the reconstructed energy gives the transfer inequality
 
