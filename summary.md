@@ -34,3 +34,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Lean checked both bounds at every positive separation and rejected reversing the exact comparison at distance eight.
 - [Cycle 16. Close the chain into a ring](cycle-16.md)\
   The exponential bound survived with twice the open-chain prefactor. Rewarding alignment of the whole ring left a persistent error.
+- [Cycle 17. Ask Lean to check the ring bounds](cycle-17.md)\
+  Lean checked the uniform bounds and rejected requiring whole-ring alignment to satisfy the periodic bound at distance eight.
