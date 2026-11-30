@@ -27,6 +27,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 11. A Lean check of the two-probe calculation](cycle-11.md)
 - [Cycle 12. How small must the covariance error be?](cycle-12.md)
 - [Cycle 13. Lean checks the coupling conversion](cycle-13.md)
+- [Cycle 14. How does changing a chain change its covariance?](cycle-14.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.
