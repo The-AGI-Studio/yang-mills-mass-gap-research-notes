@@ -1,6 +1,6 @@
 # Cycle 15. Lean checks the chain covariance bounds
 
-We asked Lean to check how quickly the covariance error falls in the model chain. It accepted the bound for every separation and rejected using it for the whole-chain change. This is a machine-checked statement about the chain model, and the Yang–Mills mass gap remains open.
+We asked Lean to check how quickly the covariance error falls in the model chain. Lean accepted the bound for the nearest-neighbor change at every positive separation. At distance eight, it checked that the whole-chain change exceeds that bound. This is a machine-checked statement about the chain model, and the Yang–Mills mass gap remains open.
 
 30 November 2026. [Chain model and exact enumeration](cycle-14.md) · [Lean source](chain_covariance.lean)
 
@@ -22,4 +22,14 @@ With Lean 4.8.0 on the command path, run from the repository root.
 lean chain_covariance.lean
 ```
 
-Lean accepted all five declarations. The audit lists only Lean's standard `Classical.choice`, `propext` and `Quot.sound`. The file adds no axioms. In a scratch copy, we replaced `localNumerator 8 < globalError 8` with `globalError 8 < localNumerator 8` and kept the rest of the statement and its proof term. Lean rejected the false comparison with exit status 1. Independent review of this cycle is pending.
+Lean accepted all five declarations. The file adds no axioms. The independent replay reported these exact dependencies.
+
+```text
+'ChainCovariance.bondProductEqPower' depends on axioms: [propext]
+'ChainCovariance.powerPositive' does not depend on any axioms
+'ChainCovariance.localDifferenceAndBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainCovariance.globalFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainCovariance.distanceEight' depends on axioms: [propext]
+```
+
+In a scratch copy, we replaced `localNumerator 8 < globalError 8` with `globalError 8 < localNumerator 8` and kept the rest of the statement and its proof term. Lean rejected the false comparison with exit status 1. The independent reviewer reproduced the rejection and also obtained exit status 1 by changing the whole-chain error numerator from 65535 to 65534.
