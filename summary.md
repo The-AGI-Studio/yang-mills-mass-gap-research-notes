@@ -74,3 +74,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Coupling changed the local response as width grew. Independent strips kept the same local response while the whole-section influence increased.
 - [Cycle 35. Ask Lean to check local influence across widths](cycle-35.md)\
   Lean checked the exact local increase, the larger retained fraction and the independent-strip comparison.
+- [Cycle 36. Sum the effects of single plaquette flips](cycle-36.md)\
+  At low strength the one-layer sum is bounded by 20/63 at every width. It reached 1.108057 at width five and strength 31/32.
