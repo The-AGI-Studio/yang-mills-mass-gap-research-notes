@@ -92,6 +92,11 @@ class ResearchNotesTest(unittest.TestCase):
         self.assert_rejected('transfer_gap.py', lambda text: text + b'\nprint("unexpected output")\n',
                              'Physical-gap bounds differ')
 
+    def test_printed_header_threshold_must_match(self):
+        self.assert_rejected('transfer_gap.py', lambda text: text.replace(
+            b'fast(t=4) < 1/16 < slow(t=4)', b'fast(t=4) < 1/17 < slow(t=4)', 1),
+            'Cycle 1 output header differs')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

@@ -21,6 +21,7 @@ DECLARED_TARGETS = {
     'cycle-01.md': ('research-map.md',),
     'research-map.md': ('README.md', 'sources.md'),
 }
+OUTPUT_HEADER = 'n | physical-gap bounds | fast(t=4) < 1/16 < slow(t=4)'
 BOUND_ROWS = (
     '2 | [1/2, 2/3] | yes',
     '4 | [1/4, 4/15] | yes',
@@ -58,6 +59,7 @@ def check_calculations():
                             capture_output=True, text=True, timeout=30)
     require(result.returncode == 0, f'transfer_gap.py failed: {result.stderr.strip()}')
     lines = result.stdout.splitlines()
+    require(lines[:1] == [OUTPUT_HEADER], 'Cycle 1 output header differs from the checked reference')
     require([line.strip() for line in lines[1:-2]] == list(BOUND_ROWS),
             'Physical-gap bounds differ from the checked reference values')
     require(lines[-2:] == [
