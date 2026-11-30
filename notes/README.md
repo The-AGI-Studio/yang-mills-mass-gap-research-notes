@@ -181,6 +181,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   Larger groups retain the width-five exponential base at widths six and seven. Direct influence stays small in the tested slabs.\
   The prefactor still depends on width, and the every-length derivation awaits independent review.
 
+- [A conjecture for boundary decay uniform in width](conjecture-for-width-uniform-boundary-decay.md)\
+  One conjectural inequality with a width-independent prefactor, with a local coupling criterion that would suffice.\
+  The conjecture concerns a fixed binary gauge slab in lattice units. The continuum construction and its spectrum remain separate.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\

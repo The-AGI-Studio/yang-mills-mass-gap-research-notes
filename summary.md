@@ -117,3 +117,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   In the same four-layer slab the comparison lower bound is 1.002194151, while the directly measured influence falls by more than a factor of 5,000.
 - [Cycle 56. Boundary decay at widths six and seven](notes/boundary-decay-at-widths-six-and-seven.md)\
   The rate 3/50 survives at every length with groups of 23 and 27 layers, while the 18-layer test misses. Direct influence at depth 18 stays below half the benchmark in the matched examples.
+- [Cycle 57. A conjecture for boundary decay uniform in width](notes/conjecture-for-width-uniform-boundary-decay.md)\
+  The conjecture is 12(3/50)^d for all widths and lengths at strength one half. Width eight is the next widening test. Equal single-site marginals leave the parity effect uncontrolled.
