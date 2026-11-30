@@ -149,6 +149,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   One positive vector gives strict contraction at widths five and six. Equal weights fail.\
   The two computations fix the slab length at four and the strength at one half.
 
+- [Three-column blocks at widths seven and eight](three-column-blocks-at-larger-widths.md)\
+  A single expansion vector rules out strict contraction at both widths.\
+  The obstruction fixes the three-column partition, four layers and the weight parameter.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\

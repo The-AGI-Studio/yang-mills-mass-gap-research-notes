@@ -103,3 +103,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   The topic index links the existing notes in place and gives the scope of each result.
 - [Cycle 49. Three-column block influence](notes/three-column-block-comparison.md)\
   One set of positive weights gives a bound of about 0.993317 at both widths. Equal weights and the matched two-column comparison still fail.
+- [Cycle 50. Three-column blocks at widths seven and eight](notes/three-column-blocks-at-larger-widths.md)\
+  Every positive weighting fails at both widths. The matched width-six matrix still contracts.
