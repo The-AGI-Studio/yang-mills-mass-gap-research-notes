@@ -36,6 +36,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 20. Winding-loop decay on a gauge torus](cycle-20.md)
 - [Cycle 21. Lean checks the torus model bounds](cycle-21.md)
 - [Cycle 22. Local plaquettes under torus tuning](cycle-22.md)
+- [Cycle 23. Lean checks the plaquette comparisons](cycle-23.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.
