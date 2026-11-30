@@ -80,3 +80,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Lean checked the exact weak row and the strong sum above 11/10, and rejected the claim that the strong sum is below one.
 - [Cycle 38. Follow the weights from later slab layers](cycle-38.md)\
   All tested weak rows stayed below 20/63. Removing future weights changed the exact two-layer marginal and erased distant effects.
+- [Cycle 39. Map what remains](cycle-39.md)\
+  One table traces all 38 prior cycles to their first barriers. The map ranks three obstacles that finite calculations cannot resolve on their own.
