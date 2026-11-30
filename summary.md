@@ -4,6 +4,9 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 
 The early cycles test what can hide slow modes in finite calculations. The later cycles move from transfer matrices and chains to lattice gauge models. Cycle 30 gives a decay estimate for a slab of fixed width in lattice units. Cycle 31 checks selected cases in Lean.
 
+- [Boundary influence in a finite Z₂ gauge slab](boundary-influence-z2-slabs.md)\
+  Standalone derivations of width-uniform one-layer influence and weak-strength decay across layers, with worked examples.
+
 - [Cycle 1. Finite transfer gaps](cycle-01.md)\
   Every finite model had a positive gap, while its limit had energies arbitrarily close to zero.
 - [Cycle 2. Convert the correlation bound to physical time](cycle-02.md)\
