@@ -6,7 +6,7 @@
 
 ## The inequality in a reconstructed phase
 
-The committee assessment has two distinct steps. Equation (12) decomposes the mixed continuum correlations into component correlations indexed by characters $`\xi`$ with measure $`\nu`$. Theorem 6.1 reconstructs the component theories. For the centered stress-tensor trace from Cycle 4, keep the centering within each component and write $`v_\xi`$ for its reflected state. Use this notation for components in which the centered correlation is defined. [Committee assessment, `6.1 and Theorem 6.1](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=8)
+The committee assessment has two distinct steps. Equation (12) decomposes the mixed continuum correlations into component correlations indexed by characters $`\xi`$ with measure $`\nu`$. Theorem 6.1 reconstructs the component theories. For the centered stress-tensor trace from Cycle 4, keep the centering within each component and write $`v_\xi`$ for its reflected state. Use this notation for components in which the centered correlation is defined. [Committee assessment, section 6.1 and Theorem 6.1](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=8)
 
 For a physical block $`\tau>0`$ and time $`t\ge0`$, put $`w_\xi=e^{-tH_\xi/2}v_\xi`$ and $`C_\xi(t)=\|w_\xi\|^2`$. Positivity of the reconstructed energy gives the transfer inequality
 
@@ -21,7 +21,7 @@ This bound holds within each phase because the transfer spectrum lies in $`[0,1]
 C_\xi(t+\tau)^2\le C_\xi(t)C_\xi(t+2\tau).
 ```
 
-For a nonzero probe, the one-block ratio can therefore increase along the times $`t,t+\tau,t+2\tau,\ldots`$. An early strict factor cannot be carried forward just by iterating the two inequalities. The control obtained in this trace is the factor $`1`$. A factor strictly below one as $`t`$ grows would require additional spectral information. The assessment supplies no mass-gap result. [Committee assessment, `8](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=13)
+For a nonzero probe, the one-block ratio can therefore increase along the times $`t,t+\tau,t+2\tau,\ldots`$. An early strict factor cannot be carried forward just by iterating the two inequalities. The control obtained in this trace is the factor $`1`$. A factor strictly below one as $`t`$ grows would require additional spectral information. The assessment supplies no mass-gap result. [Committee assessment, section 8](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=13)
 
 ## Why an averaged estimate alone can miss a phase
 
