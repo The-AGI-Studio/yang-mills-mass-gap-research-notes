@@ -161,6 +161,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   Computes the actual influence for every section, target column and measured layer in widths one to five.\
   The calculation fixes four layers and the weight parameter; a general decay estimate remains open.
 
+- [Lean check of direct boundary influence](formal-check-of-direct-boundary-influence.md)\
+  Computes the transfer weights independently in Lean and matches the exact finite table.\
+  The check uses the Lean compiled evaluator and the stated four-layer models.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\

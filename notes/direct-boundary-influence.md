@@ -31,11 +31,11 @@ This retains every later-layer weight. The computation applies the [integer tran
 | 4 | 0.065995467066 | 0.003712747853 | 0.000208236134 | 0.000011889888 |
 | 5 | 0.067546292015 | 0.003853571349 | 0.000219589359 | 0.000012730626 |
 
-In these cases widening increases the influence at a fixed depth. For each tested width, the maximum at the next layer is strictly below $`3/50`$ times the preceding maximum. At width five the last three ratios are about 0.05705, 0.05698 and 0.05798.
+In these cases widening increases the influence at a fixed depth. For each tested width, the maximum at the next layer is strictly below $`3/50`$ times the preceding maximum. At width five the last three ratios are about 0.057051, 0.056983 and 0.057975.
 
 **Control 2.** At $`b=0`$ the transfer rows are identical, so the starting section cancels from the probability. All 60 target influences in the same dimensions are zero. A second control deliberately requires a width-five terminal influence of at least $`1/1000`$. The exact terminal value is smaller, and that command exits with status 1.
 
-The earlier two-column block test used a sufficient condition for a comparison theorem. Its failure and the observed decay here concern the same finite slab and observable. The four-layer calculation leaves decay at arbitrary width or length open.
+The earlier two-column block test used a sufficient condition for a comparison theorem. That condition failed on the slab whose single-square probabilities are measured here. The four-layer calculation leaves decay at arbitrary width or length open.
 
 ~~~sh
 python -B computations/direct_boundary_influence.py

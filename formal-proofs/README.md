@@ -21,3 +21,4 @@ Each Lean file below retains its original address. Its accompanying note states 
 | Joint slab comparison | [joint_slab_comparison.lean](../joint_slab_comparison.lean) | [Cycle 41](../cycle-41.md) |
 | Whole-layer updates | [slab_layer_blocks.lean](../slab_layer_blocks.lean) | [Cycle 43](../cycle-43.md) |
 | Block width comparisons | [slab_width_blocks.lean](../slab_width_blocks.lean) | [Cycle 45](../cycle-45.md) |
+| Direct boundary influence | [direct_boundary_influence.lean](direct_boundary_influence.lean) | [Cycle 53](../notes/formal-check-of-direct-boundary-influence.md) |

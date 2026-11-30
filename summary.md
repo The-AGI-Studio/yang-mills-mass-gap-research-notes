@@ -109,3 +109,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   The smallest failed two-column slab still fails with each of its 32 starting sections treated separately.
 - [Cycle 52. Direct boundary influence across four slab layers](notes/direct-boundary-influence.md)\
   At width five the largest influence fell from 0.067546292 to 0.000012731 despite the failed comparison condition.
+- [Cycle 53. Lean check of direct boundary influence](notes/formal-check-of-direct-boundary-influence.md)\
+  Lean reproduced all 20 layer maxima and rejected the width-five terminal floor.
