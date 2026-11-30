@@ -26,3 +26,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Lean checked the two separate ratios and their failing difference using exact fractions. The file adds no axioms.
 - [Cycle 12. Compare decay after blocking](cycle-12.md)\
   In the models, an exponentially shrinking error preserves a rate. A uniformly small error can hide a slowly decaying contribution.
+- [Cycle 13. Ask Lean to check the coupling conversion](cycle-13.md)\
+  Lean checked the factor of four, the strict boundary and the sign flip.
