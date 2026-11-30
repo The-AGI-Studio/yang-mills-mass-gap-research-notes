@@ -60,3 +60,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   All 7,776 interior comparisons fit the bound. The matched boundary example exceeded it.
 - [Cycle 29. Ask Lean to check the wider slab](cycle-29.md)\
   Lean checked the wider slab comparison and rejected extending the interior bound to the boundary example.
+- [Cycle 30. Test uniform decay in the wider slab](cycle-30.md)\
+  Three-layer steps gave a uniform rate. The covariance change stayed large after cross-section weights were removed.
