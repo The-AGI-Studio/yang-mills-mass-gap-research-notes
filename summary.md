@@ -36,3 +36,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The exponential bound survived with twice the open-chain prefactor. Rewarding alignment of the whole ring left a persistent error.
 - [Cycle 17. Ask Lean to check the ring bounds](cycle-17.md)\
   Lean checked the uniform bounds and rejected requiring whole-ring alignment to satisfy the periodic bound at distance eight.
+- [Cycle 18. Test winding loops on a gauge cylinder](cycle-18.md)\
+  Changing local plaquette weights gave an area-decaying error. Rewarding flatness of the whole strip left a persistent error.

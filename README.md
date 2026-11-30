@@ -31,6 +31,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 15. Lean checks the chain covariance bounds](cycle-15.md)
 - [Cycle 16. Does the chain bound survive on a ring?](cycle-16.md)
 - [Cycle 17. Lean checks the ring covariance bounds](cycle-17.md)
+- [Cycle 18. Winding-loop errors on a gauge cylinder](cycle-18.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.
