@@ -18,3 +18,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   A small slow contribution passed the early tests in a transfer tower and a random walk. Both models breached the threshold late.
 - [Cycle 8. Test combinations of two probes](cycle-08.md)\
   Each probe returned about 0.289 on its own. Their difference returned 0.875 and failed the 0.75 threshold.
+- [Cycle 9. Give the test exact cross-correlations](cycle-09.md)\
+  Measurements with an absolute tolerance could still hide the slow mode. The exact matrix test exposed it using one time step.

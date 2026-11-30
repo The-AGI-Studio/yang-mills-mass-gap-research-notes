@@ -22,6 +22,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 6. Which transfer inequality survives phase selection?](cycle-06.md)
 - [Cycle 7. Can short-time measurements miss slow decay?](cycle-07.md)
 - [Cycle 8. Two fast-looking probes can hide a slow mode](cycle-08.md)
+- [Cycle 9. What measurements would rule out a hidden slow mode?](cycle-09.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.
