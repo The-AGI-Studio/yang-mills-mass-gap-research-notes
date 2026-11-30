@@ -1,6 +1,6 @@
 # Cycle 41. Lean checks the joint slab comparison
 
-We asked Lean to check the arithmetic behind the slab model's smallest failure of the comparison test. Lean accepted the exact calculations for all twenty small rectangles and rejected a version that says the two-by-four rectangle passes. The check concerns a finite gauge model, and the continuum construction and four-dimensional Yang–Mills mass gap remain open.
+We asked Lean to check the arithmetic behind the failure with the fewest cubes at interaction strength one half in the finite slab model. Lean accepted the integer comparison certificates for all twenty rectangles with at most eight cubes and rejected a claim that the two-by-four rectangle passes. The check concerns a finite gauge model, and the continuum construction and four-dimensional Yang–Mills mass gap remain open.
 
 30 November 2026. **Machine-checked statements about a finite model.** [Joint slab comparison](cycle-40.md) · [Lean source](joint_slab_comparison.lean)
 
