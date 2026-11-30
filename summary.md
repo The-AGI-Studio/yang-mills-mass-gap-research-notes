@@ -24,3 +24,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   For four-dimensional SU(2), the strong-coupling estimate needs the assessed inverse coupling below 1/12. The continuum tuning eventually exceeds it.
 - [Cycle 11. Ask Lean to check the model](cycle-11.md)\
   Lean checked the two separate ratios and their failing difference using exact fractions. The file adds no axioms.
+- [Cycle 12. Compare decay after blocking](cycle-12.md)\
+  In the models, an exponentially shrinking error preserves a rate. A uniformly small error can hide a slowly decaying contribution.
