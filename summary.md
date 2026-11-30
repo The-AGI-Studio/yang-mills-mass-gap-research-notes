@@ -82,3 +82,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   All tested weak rows stayed below 20/63. Removing future weights changed the exact two-layer marginal and erased distant effects.
 - [Cycle 39. Map what remains](cycle-39.md)\
   One table traces all 38 prior cycles to their first barriers. The map ranks three obstacles that finite calculations cannot resolve on their own.
+- [Cycle 40. Keep later layers in the slab comparison](cycle-40.md)\
+  The joint law gives width- and length-uniform decay at weak strength. At strength 1/2 the comparison condition first fails at width two and length four.
