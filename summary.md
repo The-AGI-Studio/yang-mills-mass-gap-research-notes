@@ -78,3 +78,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   At low strength the one-layer sum is bounded by 20/63 at every width. It reached 1.108057 at width five and strength 31/32.
 - [Cycle 37. Lean checks the single-flip influence sums](cycle-37.md)\
   Lean checked the exact weak row and the strong sum above 11/10, and rejected the claim that the strong sum is below one.
+- [Cycle 38. Follow the weights from later slab layers](cycle-38.md)\
+  All tested weak rows stayed below 20/63. Removing future weights changed the exact two-layer marginal and erased distant effects.
