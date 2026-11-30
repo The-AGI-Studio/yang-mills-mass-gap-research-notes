@@ -153,6 +153,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   A single expansion vector rules out strict contraction at both widths.\
   The obstruction fixes the three-column partition, four layers and the weight parameter.
 
+- [Influence of individual starting sections](fixed-start-block-influence.md)\
+  Fixing the initial signs changes the matrices. All 32 still fail the comparison condition.\
+  The certificate concerns the actual two-column block conditionals of the five-by-four slab.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\

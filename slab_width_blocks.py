@@ -51,13 +51,16 @@ def span(patterns, settings):
     return tuple(sorted(signatures))
 
 
-def influence_row(target, blocks, factors, site_count, width):
+def influence_row(target, blocks, factors, site_count, width, starting_section):
     target_mask = mask(target)
     touching = tuple(factor for factor in factors if factor & target_mask)
     local = tuple(mask(i for i, site in enumerate(target) if factor & (1 << site))
                   for factor in touching)
     outside = tuple(factor & ~target_mask for factor in touching)
-    boundary_sites = tuple(site for site in range(site_count + width)
+    boundary_limit = site_count + width if starting_section is None else site_count
+    fixed_start = 0 if starting_section is None else starting_section << site_count
+    start_parity = parity_signature(fixed_start, outside)
+    boundary_sites = tuple(site for site in range(boundary_limit)
                            if any(pattern & (1 << site) for pattern in outside))
     local_data = tuple((3**(len(target) - state.bit_count()), parity_signature(state, local))
                        for state in range(1 << len(target)))
@@ -80,18 +83,25 @@ def influence_row(target, blocks, factors, site_count, width):
             row.append(Fraction(0))
             continue
         fixed = span(outside, (site for site in boundary_sites if site not in block))
-        pairs = {tuple(sorted((a ^ context, b ^ context)))
+        pairs = {tuple(sorted((a ^ context ^ start_parity, b ^ context ^ start_parity)))
                  for a, b in combinations(varying, 2) for context in fixed}
         row.append(max(total_variation(weights(a), weights(b)) for a, b in pairs))
         comparisons += len(pairs)
     return tuple(row), comparisons
 
 
-def compare(width, block_width):
+def compare(width, block_width, *, starting_section=None):
+    """Calculate the common matrix, or the matrix for one fixed starting section.
+
+    In a fixed section, bit i is set when the starting sign in column i is negative.
+    """
+    if starting_section is not None and not 0 <= starting_section < 1 << width:
+        raise ValueError("starting section mask is outside the slab width")
     blocks = partition(width, block_width)
     factors = factors_with_start(width)
     site_count = LAYERS * (2 * width + 1)
-    rows = [influence_row(target, blocks, factors, site_count, width) for target in blocks]
+    rows = [influence_row(target, blocks, factors, site_count, width, starting_section)
+            for target in blocks]
     matrix = tuple(row for row, _ in rows)
     return blocks, matrix, sum(count for _, count in rows)
 
