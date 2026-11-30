@@ -157,6 +157,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   Fixing the initial signs changes the matrices. All 32 still fail the comparison condition.\
   The certificate concerns the actual two-column block conditionals of the five-by-four slab.
 
+- [Direct boundary influence across four slab layers](direct-boundary-influence.md)\
+  Computes the actual influence for every section, target column and measured layer in widths one to five.\
+  The calculation fixes four layers and the weight parameter; a general decay estimate remains open.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\

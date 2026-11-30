@@ -107,3 +107,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Every positive weighting fails at both widths. The matched width-six matrix still contracts.
 - [Cycle 51. Influence of individual starting sections](notes/fixed-start-block-influence.md)\
   The smallest failed two-column slab still fails with each of its 32 starting sections treated separately.
+- [Cycle 52. Direct boundary influence across four slab layers](notes/direct-boundary-influence.md)\
+  At width five the largest influence fell from 0.067546292 to 0.000012731 despite the failed comparison condition.
