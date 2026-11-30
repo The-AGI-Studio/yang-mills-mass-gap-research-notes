@@ -121,3 +121,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   The conjecture is 12(3/50)^d for all widths and lengths at strength one half. Width eight is the next widening test. Equal single-site marginals leave the parity effect uncontrolled.
 - [Cycle 58. Starting-column influence at width eight](notes/starting-column-influence-at-width-eight.md)\
   All 560 exact contributions meet the tested absolute depth-and-distance bound. At depth 18, distant columns account for 27.16 percent of the sum with eight later layers.
+- [Cycle 59. A summable sideways bound for one free-end layer](notes/summable-sideways-bound-for-one-layer.md)\
+  One layer gives spatial decay by a factor 1/8 per column and a width-independent sum of at most 12/49. The second layer creates a distant conditional effect at width two.

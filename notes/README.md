@@ -189,6 +189,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   An exact width-eight grid separates the measured effect into each starting-column contribution.\
   The absolute profile passes on the finite grid. Decay relative to the central contribution fails as the influence spreads sideways.
 
+- [A summable sideways bound for one free-end layer](summable-sideways-bound-for-one-layer.md)\
+  Derives a width-independent sideways estimate when the target is one layer from the start and there are no later layers.\
+  A width-two control exhibits the precise conditional independence that fails when a second layer is retained.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\
