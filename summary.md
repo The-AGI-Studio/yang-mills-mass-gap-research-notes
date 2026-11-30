@@ -88,3 +88,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Lean checked positive-vector certificates for all twenty rectangles through eight cubes and rejected contraction for the two-by-four control.
 - [Cycle 42. Update a whole slab layer at once](cycle-42.md)\
   The two-by-four slab contracts under five-sign layer updates with row sum about 0.586. Single-plaquette updates still fail on the same law.
+- [Cycle 43. Lean checks the slab block comparison](cycle-43.md)\
+  Lean checked the exact row bound and zero-strength control. It rejected the assertion that the row bound reaches one.
