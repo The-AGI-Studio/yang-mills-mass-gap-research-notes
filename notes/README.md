@@ -177,6 +177,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   Gives three exact values showing that the stated sufficient matrix test fails while the chosen direct influence decays.\
   The three values concern the same four-layer model. The all-length estimate is given separately.
 
+- [Boundary decay at widths six and seven](boundary-decay-at-widths-six-and-seven.md)\
+  Larger groups retain the width-five exponential base at widths six and seven. Direct influence stays small in the tested slabs.\
+  The prefactor still depends on width, and the every-length derivation awaits independent review.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\

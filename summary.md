@@ -115,3 +115,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   An 18-layer exact certificate gives the envelope 8(3/50)^d with every later weight retained. The bound fixes width five and strength one half.
 - [Cycle 55. Why a failed comparison test can coexist with decay](notes/why-a-sufficient-comparison-can-fail.md)\
   In the same four-layer slab the comparison lower bound is 1.002194151, while the directly measured influence falls by more than a factor of 5,000.
+- [Cycle 56. Boundary decay at widths six and seven](notes/boundary-decay-at-widths-six-and-seven.md)\
+  The rate 3/50 survives at every length with groups of 23 and 27 layers, while the 18-layer test misses. Direct influence at depth 18 stays below half the benchmark in the matched examples.
