@@ -101,3 +101,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Every positive weighting of the tested common comparison matrix exceeds one at both widths. Changing the partition or comparison remains open.
 - [Cycle 48. Index of mathematical results](notes/README.md)\
   The topic index links the existing notes in place and gives the scope of each result.
+- [Cycle 49. Three-column block influence](notes/three-column-block-comparison.md)\
+  One set of positive weights gives a bound of about 0.993317 at both widths. Equal weights and the matched two-column comparison still fail.

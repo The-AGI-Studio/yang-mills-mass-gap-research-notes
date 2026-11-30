@@ -145,6 +145,10 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   Every positive weighting of the tested common comparison matrix exceeds one at both widths. Changing the partition or comparison remains open.\
   The obstruction concerns this common comparison matrix and partition. Other estimates remain possible.
 
+- [Three-column block influence](three-column-block-comparison.md)\
+  One positive vector gives strict contraction at widths five and six. Equal weights fail.\
+  The two computations fix the slab length at four and the strength at one half.
+
 ## Continuum scaling and open questions
 
 - [Strong-coupling estimates and the Wilson tuning](../cycle-10.md)\
