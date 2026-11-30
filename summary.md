@@ -32,3 +32,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The nearest-neighbor change gave exponential decay independent of chain length. A change favoring alignment of the whole chain left an error of at least 3/64.
 - [Cycle 15. Ask Lean to check the chain bounds](cycle-15.md)\
   Lean checked both bounds at every positive separation and rejected reversing the exact comparison at distance eight.
+- [Cycle 16. Close the chain into a ring](cycle-16.md)\
+  The exponential bound survived with twice the open-chain prefactor. Rewarding alignment of the whole ring left a persistent error.
