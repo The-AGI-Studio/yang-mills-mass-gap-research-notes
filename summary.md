@@ -38,3 +38,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Lean checked the uniform bounds and rejected requiring whole-ring alignment to satisfy the periodic bound at distance eight.
 - [Cycle 18. Test winding loops on a gauge cylinder](cycle-18.md)\
   Changing local plaquette weights gave an area-decaying error. Rewarding flatness of the whole strip left a persistent error.
+- [Cycle 19. Ask Lean to check the winding-loop bounds](cycle-19.md)\
+  Lean checked the local envelope and the whole-strip floor. It rejected requiring the whole-strip change to meet the local envelope in the three-by-two example.
