@@ -1,6 +1,6 @@
 # Three-column block influence in finite gauge slabs
 
-We tested whether grouping three columns of squares at a time can make boundary changes shrink in the same two slab models where groups of two columns failed. The three-column comparison shrank changes at both widths when we weighted the groups, and it still failed with equal weights. This is a result about two finite gauge slabs, with the Yang–Mills existence and mass-gap problem still open.
+We tested whether grouping three columns of squares at a time can make boundary changes shrink in the same two slab models where groups of two columns failed. At both tested widths, the chosen weights make the three-column influence matrix contract, while equal weights fail this matrix test. This is a result about two finite gauge slabs, with the Yang–Mills existence and mass-gap problem still open.
 
 30 November 2026. **Exact finite-model computation.** [Two-column comparison](../cycle-47.md) · [Reproduce the computation](../computations/three_column_block_comparison.py)
 

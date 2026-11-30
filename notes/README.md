@@ -67,7 +67,7 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
   Lean checked the exact weak row and the strong sum above 11/10, and rejected the claim that the strong sum is below one.\
   Lean checks finite rational rows. The all-width argument uses the cited comparison theorem.
 - [Boundary influence in finite Z₂ gauge slabs](../boundary-influence-z2-slabs.md)\
-  Works through the one-layer comparison and the joint-law comparison across layers.\
+  In this finite model of square-face signs, a standard comparison theorem bounds how quickly the effect of a starting-boundary change falls across layers at weak interaction.\
   The hypotheses fix the model, boundary conditions and weak-strength ranges. The continuum problem remains open.
 
 ## Finite gauge slabs and block updates

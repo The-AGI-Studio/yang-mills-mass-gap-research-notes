@@ -4,9 +4,11 @@ The Yang–Mills Millennium Prize problem asks whether a nontrivial four-dimensi
 
 **Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these research notes.**
 
-Original notes are licensed CC BY 4.0. Original code is MIT-licensed. [License terms](LICENSE.md)
+The studio [License terms](LICENSE.md)
 
-Start with the [running research summary](summary.md).
+In this finite model of square-face signs, a standard comparison theorem bounds how quickly the effect of a starting-boundary change falls across layers at weak interaction. [Boundary influence in a finite gauge slab](boundary-influence-z2-slabs.md)
+
+Start with the [notes by topic](notes/README.md) or the [running research summary](summary.md).
 
 ## Status on 30 November 2026
 
