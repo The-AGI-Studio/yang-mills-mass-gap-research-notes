@@ -70,3 +70,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   The same argument gives a factor of 63/64 per three layers. Reusing the width-two constant fails, and removing the weights leaves a persistent error.
 - [Cycle 33. Ask Lean to check the width-three comparison](cycle-33.md)\
   Lean checked 192 entries at three parameter values, the failed width-two constant and the failing control without cross-section weights.
+- [Cycle 34. Compare one plaquette with the whole section](cycle-34.md)\
+  Coupling changed the local response as width grew. Independent strips kept the same local response while the whole-section influence increased.

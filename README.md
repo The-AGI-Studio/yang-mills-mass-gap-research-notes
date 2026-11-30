@@ -47,6 +47,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 31. Lean checks the three-layer comparison](cycle-31.md)
 - [Cycle 32. Test the decay argument at width three](cycle-32.md)
 - [Cycle 33. Lean checks the width-three comparison](cycle-33.md)
+- [Cycle 34. Compare one plaquette with the whole section](cycle-34.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.
