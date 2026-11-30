@@ -1,6 +1,6 @@
 # Cycle 43. Lean checks the slab block comparison
 
-We asked Lean to check the exact numbers behind the slab model's block comparison. Lean recovered the same influence sum, about 0.586, and rejected a version that says it reaches one. The check concerns the finite slab model, and it leaves the continuum construction and the Yang–Mills mass gap open.
+We asked Lean to check the exact numbers behind the slab model's block comparison. Lean recovered the same influence sum, about 0.586, and rejected a version that says it is at least one. The check concerns the finite slab model, and it leaves the continuum construction and the Yang–Mills mass gap open.
 
 30 November 2026. **Machine-checked statements about a finite model.** [The block calculation](cycle-42.md) · [Lean source](slab_layer_blocks.lean)
 

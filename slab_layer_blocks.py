@@ -34,9 +34,16 @@ def total_variation(weights, other):
     return Fraction(numerator, 2 * total * other_total)
 
 
-def influence_maxima(p, q):
-    laws = {(left, right): tuple(block_weights(left, right, p, q))
+def boundary_weights(p, q):
+    return {(left, right): tuple(block_weights(left, right, p, q))
             for left, right in product(range(4), (*range(4), None))}
+
+
+def influence_maxima(p, q):
+    return max_law_influences(boundary_weights(p, q))
+
+
+def max_law_influences(laws):
     pairs = list(combinations(range(4), 2))
     left = max(total_variation(laws[a, fixed], laws[b, fixed])
                for a, b in pairs for fixed in range(4))
@@ -77,6 +84,7 @@ def cross_check(factors):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--require-singleton-contraction', action='store_true')
+    parser.add_argument('--bias-zero-strength', action='store_true')
     args = parser.parse_args()
 
     factors = cube_factors(2, 4)
@@ -88,8 +96,17 @@ def main():
     print(f'Half-strength influence maxima (left, right, end): {left}, {right}, {end}.')
     print(f'Largest four-layer block row sum: {max(rows)}.')
     print('All 52 representative block laws match the unchanged joint weight.')
-    assert influence_maxima(0, 1) == (0, 0, 0)
+    zero = boundary_weights(0, 1)
+    if args.bias_zero_strength:
+        # Give the same factor of two to states with the first sign positive.
+        zero = {boundary: tuple(2 * weight if state % 2 == 0 else weight
+                                for state, weight in enumerate(weights))
+                for boundary, weights in zero.items()}
+    assert max_law_influences(zero) == (0, 0, 0)
     print('Zero-strength control: every block row sum is zero.')
+    assert len(zero) == 20 and all(weights == (1,) * 32 for weights in zero.values()), (
+        'zero-strength weights must all be unit weights')
+    print('All 20 zero-strength boundary weight lists have 32 unit entries.')
 
     singleton = scaled_rows(factors, 20)
     witness = test_vector(singleton, 4, 100)

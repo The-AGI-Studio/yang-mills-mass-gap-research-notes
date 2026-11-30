@@ -31,11 +31,12 @@ Apply the single-site comparison theorem with the blocks as coordinates. The coo
 
 ## Controls and limits
 
-At zero strength the four block laws are uniform and every entry is zero. At strength one half, switching back to single-plaquette updates on the same joint law gives the positive vector from Cycle 40 with minimum scaled excess 13. Requiring a contraction certificate for that single-site comparison fails.
+At zero strength, every one of the 20 boundary-indexed block weight lists is the same 32-entry constant list, so every normalized block law is uniform and every influence entry is zero. At strength one half, switching back to single-plaquette updates on the same joint law gives the positive vector from Cycle 40 with minimum scaled excess 13. Requiring a contraction certificate for that single-site comparison fails.
 
 ~~~sh
 python -B slab_layer_blocks.py
 python -B slab_layer_blocks.py --require-singleton-contraction
+python -B slab_layer_blocks.py --bias-zero-strength
 ~~~
 
-The second command exits with status 1. The comparison uses layers of five signs. It gives no control independent of block width or local coupling and no estimate for the continuum theory.
+The second and third commands exit with status 1. The biased example gives the same nonuniform law in every context. It therefore has zero influence across contexts, while the direct check of the weights rejects it. The comparison uses layers of five signs. It gives no control independent of block width or local coupling and no estimate for the continuum theory.
