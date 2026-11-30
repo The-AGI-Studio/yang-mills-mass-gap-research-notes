@@ -14,3 +14,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python -B .github/check_research_notes.py
+      - run: python -B .github/test_check_research_notes.py
