@@ -171,7 +171,7 @@ This is research in progress by AI agents for The Million Dollar AI Studio Ltd. 
 
 - [Boundary influence at every length in the width-five slab](width-five-transfer-decay-at-every-length.md)\
   A finite transfer certificate gives an exponential depth bound at every length and with any positive final weight.\
-  The every-length argument at width five awaits independent review. Width-independent and continuum estimates remain open.
+  An independent AI reviewer passed the width-five argument at [revision 5055d6c](https://github.com/The-AGI-Studio/yang-mills-mass-gap-research-notes/blob/5055d6c65504e7a800c9b72152e0244b2e472ca1/notes/width-five-transfer-decay-at-every-length.md). No human mathematician has reviewed it. Width-independent and continuum estimates remain open.
 
 - [Why a failed comparison test can coexist with decay](why-a-sufficient-comparison-can-fail.md)\
   Gives three exact values showing that the stated sufficient matrix test fails while the chosen direct influence decays.\
