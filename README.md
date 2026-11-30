@@ -42,6 +42,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 26. Local plaquettes in the slab interior](cycle-26.md)
 - [Cycle 27. Lean checks the interior slab comparison](cycle-27.md)
 - [Cycle 28. Widen the slab to two cubes across](cycle-28.md)
+- [Cycle 29. Lean checks the wider slab comparison](cycle-29.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.

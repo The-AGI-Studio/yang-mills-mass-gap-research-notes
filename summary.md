@@ -58,3 +58,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Lean checked both exact errors and rejected applying the interior threshold to the boundary example.
 - [Cycle 28. Widen the slab to two cubes across](cycle-28.md)\
   All 7,776 interior comparisons fit the bound. The matched boundary example exceeded it.
+- [Cycle 29. Ask Lean to check the wider slab](cycle-29.md)\
+  Lean checked the wider slab comparison and rejected extending the interior bound to the boundary example.
