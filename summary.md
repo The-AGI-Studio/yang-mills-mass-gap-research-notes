@@ -48,3 +48,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Tuning left an inverse-square covariance error for single plaquettes. Differences of adjacent plaquettes gave zero covariance at the same separations.
 - [Cycle 23. Ask Lean to check the plaquette comparisons](cycle-23.md)\
   Lean checked the factorization, cancellation and exact comparison. It rejected requiring the tuned example to meet the fixed-strength bound.
+- [Cycle 24. Test local plaquettes in an open slab](cycle-24.md)\
+  An exponential bound survived tuning in the narrow three-dimensional slab. The side-face differences had zero covariance.
