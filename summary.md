@@ -92,3 +92,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Lean checked the exact row bound and zero-strength control. It rejected the assertion that the row bound reaches one.
 - [Cycle 44. Compare two block sizes as the slab widens](cycle-44.md)\
   Whole-layer row bounds rise to 0.796 at width four. Two-column blocks exceed one with equal weights and stay below 0.91 with the tested weights.
+- [Cycle 45. Lean checks the slab width comparison](cycle-45.md)\
+  Lean recomputed the shared failing row and checked the two weighted tables, both below 0.91. Reversing the failing-row inequality was rejected.
