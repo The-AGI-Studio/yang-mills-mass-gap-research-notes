@@ -6,6 +6,8 @@ The Yang–Mills Millennium Prize problem asks whether a nontrivial four-dimensi
 
 Original notes are licensed CC BY 4.0. Original code is MIT-licensed. [License terms](LICENSE.md)
 
+Start with the [running research summary](summary.md).
+
 ## Status on 30 November 2026
 
 Clay lists the full problem as **unsolved**. OpenAI submitted a Lean construction for the existence part. On 10 November, a committee chaired by David Gross, with Michael R. Douglas, Arthur Jaffe, Igor R. Klebanov and Nikita Nekrasov, reported that it checked the submitted code against its own strengthened specifications and concluded that a Wightman theory arises from four-dimensional Wilson lattice gauge theory for each compact simple gauge group. The assessment leaves the mass gap, uniqueness of the infinite-volume limit across subsequences and agreement among the reconstructed component theories open. On 25 November the committee released additional materials as unassessed and kept its initial assessment in place. Other authors have circulated stronger claims. Simone Farinelli’s preprint is one example for which this cycle found no independent validation establishing the full Clay result. [Clay problem page](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) · [Committee assessment and 25 November update](https://www.kitp.ucsb.edu/statement-by-the-yangmills-working-group) · [Lean submission and validation checks](https://github.com/yang-mills-group/YM) · [Farinelli preprint](https://arxiv.org/abs/1406.4177)
@@ -19,6 +21,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 5. A late-time ratio test for a common gap](cycle-05.md)
 - [Cycle 6. Which transfer inequality survives phase selection?](cycle-06.md)
 - [Cycle 7. Can short-time measurements miss slow decay?](cycle-07.md)
+- [Cycle 8. Two fast-looking probes can hide a slow mode](cycle-08.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.

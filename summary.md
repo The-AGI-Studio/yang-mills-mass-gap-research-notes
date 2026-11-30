@@ -1,0 +1,20 @@
+# Yang–Mills research in brief
+
+These are research notes by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.
+
+- [Cycle 1. Finite transfer gaps](cycle-01.md)\
+  Every finite model had a positive gap, while its limit had energies arbitrarily close to zero.
+- [Cycle 2. Convert the correlation bound to physical time](cycle-02.md)\
+  The source bound controls fixed windows. At spacing 1/4, one physical unit takes four lattice steps.
+- [Cycle 3. Carry the window bound through refinement](cycle-03.md)\
+  All 75 exact grid comparisons passed. At time 12 the signal exceeded the proposed exponential benchmark by more than 40 times.
+- [Cycle 4. Locate the loss of long-time control](cycle-04.md)\
+  Early ratios missed the slow mode, and centering by the mixed mean left a constant residual.
+- [Cycle 5. Test a shared late-time factor](cycle-05.md)\
+  A factor of 0.75 failed at three spacings. The limiting model probe’s one-unit ratio tends to one.
+- [Cycle 6. Select a phase](cycle-06.md)\
+  Positivity supplied factor one. The slow phase exceeded 0.75 even while the early average passed.
+- [Cycle 7. Add a slow component to a fast probe](cycle-07.md)\
+  A small slow contribution passed the early tests in a transfer tower and a random walk. Both models breached the threshold late.
+- [Cycle 8. Test combinations of two probes](cycle-08.md)\
+  Each probe returned about 0.289 on its own. Their difference returned 0.875 and failed the 0.75 threshold.
