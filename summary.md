@@ -22,3 +22,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Measurements with an absolute tolerance could still hide the slow mode. The exact matrix test exposed it using one time step.
 - [Cycle 10. Compare two coupling conventions](cycle-10.md)\
   For four-dimensional SU(2), the strong-coupling estimate needs the assessed inverse coupling below 1/12. The continuum tuning eventually exceeds it.
+- [Cycle 11. Ask Lean to check the model](cycle-11.md)\
+  Lean checked the two separate ratios and their failing difference using exact fractions. The file adds no axioms.

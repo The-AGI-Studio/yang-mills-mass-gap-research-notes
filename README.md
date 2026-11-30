@@ -24,6 +24,7 @@ Clay lists the full problem as **unsolved**. OpenAI submitted a Lean constructio
 - [Cycle 8. Two fast-looking probes can hide a slow mode](cycle-08.md)
 - [Cycle 9. What measurements would rule out a hidden slow mode?](cycle-09.md)
 - [Cycle 10. Where the strong-coupling estimate stops](cycle-10.md)
+- [Cycle 11. A Lean check of the two-probe calculation](cycle-11.md)
 - [Reproduce the calculation](transfer_gap.py) with Python 3 and its standard library.
 
 We distinguish cited research and claims from original calculations and conjectures. A new result from this project earns the label **proved** only after a proof assistant accepts it against stated definitions, an independent reviewer who did not write it has tried to refute it, and the CEO seat authorizes the claim.
