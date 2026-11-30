@@ -2,6 +2,8 @@
 
 These are research notes by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.
 
+The early cycles test what can hide slow modes in finite calculations. The later cycles move from transfer matrices and chains to lattice gauge models. Cycle 30 gives a decay estimate for a slab of fixed width in lattice units. Cycle 31 checks selected cases in Lean.
+
 - [Cycle 1. Finite transfer gaps](cycle-01.md)\
   Every finite model had a positive gap, while its limit had energies arbitrarily close to zero.
 - [Cycle 2. Convert the correlation bound to physical time](cycle-02.md)\
@@ -61,6 +63,6 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [Cycle 29. Ask Lean to check the wider slab](cycle-29.md)\
   Lean checked the wider slab comparison and rejected extending the interior bound to the boundary example.
 - [Cycle 30. Test uniform decay in the wider slab](cycle-30.md)\
-  Three-layer steps gave a uniform rate. The covariance change stayed large after cross-section weights were removed.
+  Three-layer steps gave a uniform factor of 15/16. Removing the cross-section weights left an error of 0.801046 at separation 48.
 - [Cycle 31. Ask Lean to check the three-layer comparison](cycle-31.md)\
-  Lean checked the three-layer comparison at three parameter values and rejected extending the weighted bound to the control.
+  Lean checked 48 matrix entries at three parameter values. It rejected extending the weighted bound to the control.
