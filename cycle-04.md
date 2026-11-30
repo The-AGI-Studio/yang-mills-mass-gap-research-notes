@@ -6,7 +6,7 @@
 
 ## A family in the selected vacuum phase
 
-Use the selected component $`\xi_*`$ of the construction and its centered stress-tensor trace $`\Theta`$. The assessment defines $`\Theta`$ in equations (14) and (15) by subtracting the trace's one-point expectation **in that phase**. Its glossary describes the selected phase as having a one-dimensional ground-state subspace. [10 November committee assessment, `7.2](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=10) · [Selected phase, PDF page 27](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=27)
+Use the selected component $`\xi_*`$ of the construction and its centered stress-tensor trace $`\Theta`$. The assessment defines $`\Theta`$ in equations (14) and (15) by subtracting the trace's one-point expectation **in that phase**. Its glossary describes the selected phase as having a one-dimensional ground-state subspace. [10 November committee assessment, §7.2](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=10) · [Selected phase, PDF page 27](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=27)
 
 Take real smooth smearing functions $`f`$ with compact support in positive Euclidean time, bounded away from zero. In the reflection-positive reconstruction let $`v_f`$ be the state obtained from this smeared trace. Translate the positive-time factor by $`t`$ relative to the reflected copy. The family of tests is
 
@@ -14,7 +14,7 @@ Take real smooth smearing functions $`f`$ with compact support in positive Eucli
 C_f(t)=\langle v_f,e^{-tH_{\xi_*}}v_f\rangle,\qquad t\ge 0.
 ```
 
-The trace is phase-centered, so these states are orthogonal to the phase vacuum. Each $`C_f`$ has a nonnegative spectral measure. Its value at zero is the squared norm of the reflected state. These probes describe a trace channel. A bound for this family alone would still need a density or spectral-coverage argument for the full positive-energy sector.
+The trace is phase-centered, so these states are orthogonal to the phase vacuum. Each $`C_f`$ has a nonnegative spectral measure. Its value at zero is the squared norm of the state $`v_f`$ in the reconstructed Hilbert space. Reflection enters the inner product used to compute that norm. These probes describe a trace channel. A bound for this family alone would still need a density or spectral-coverage argument for the full positive-energy sector.
 
 ## Where the published control ends
 
@@ -32,7 +32,7 @@ This is a phase-specific short-distance law. Its limit takes $`r`$ to zero, and 
 \quad(0\le t\le T,\ p\ge p_0(K_T)),
 ```
 
-where $`D_{p,f}`$ denotes the reflected and translated smeared two-point kernel **before** selection of an infinite-volume component. The order is to remove the lattice cutoff at fixed physical volume, fix $`T`$, and use compactness in volume. The bound permits a new constant and volume threshold for each $`T`$. Passing each fixed window to a subsequential limit supplies no estimate on a late-time ratio. Even a bounded final-phase correlator gives only $`C_f(t+s)\le C_f(t)`$ by positivity. A factor strictly below one would need further input. [10 November committee assessment, `5, equation (11)](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=7)
+where $`D_{p,f}`$ denotes the reflected and translated smeared two-point kernel **before** selection of an infinite-volume component. The order is to remove the lattice cutoff at fixed physical volume, fix $`T`$, and use compactness in volume. The bound permits a new constant and volume threshold for each $`T`$. Passing each fixed window to a subsequential limit supplies no estimate on a late-time ratio. Even a bounded final-phase correlator gives only $`C_f(t+s)\le C_f(t)`$ by positivity. A factor strictly below one would need further input. [10 November committee assessment, §5, equation (11)](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=7)
 
 The order of centering also matters. If a mixed state has two components with different trace expectations, subtracting the mixed expectation retains their variance as a time-independent term. The assessment reconstructs after phase decomposition. The source estimates considered here supply neither a way to pass a uniform contraction to the selected phase nor a contraction proved directly there.
 

@@ -6,7 +6,7 @@
 
 ## Conjecture
 
-Fix a compact simple gauge group and the selected reconstructed vacuum phase from the assessed construction. Let $`H`$ be its nonnegative physical Hamiltonian and let $`D`$ be the projections onto the positive-energy subspace of the linear span of positive-time smeared local-field polynomial states used in reconstruction. Use the full polynomial class: its projected span must be dense in the positive-energy subspace. The trace probes from Cycle 4 are examples, and coverage of the positive-energy subspace by the trace alone is unverified.
+Fix a compact simple gauge group and the selected reconstructed vacuum phase from the assessed construction. Let $`H`$ be its nonnegative physical Hamiltonian and let $`D`$ be the projection of the chosen positive-time polynomial span onto the positive-energy subspace. The spectral criterion below assumes that $`D`$ is dense in that subspace. The committee describes the reconstructed field-word domain, and spanning the positive-energy subspace by the trace probes alone remains unverified. [Committee assessment, pp. 31–33](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf#page=31)
 
 **Conjecture (one common late-time ratio bound).** There are a physical time increment $`\tau>0`$ and a number $`0<q<1`$ such that, for every nonzero $`v\in D`$,
 
