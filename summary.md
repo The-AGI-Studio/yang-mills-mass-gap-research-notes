@@ -66,3 +66,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Three-layer steps gave a uniform factor of 15/16. Removing the cross-section weights left an error of 0.801046 at separation 48.
 - [Cycle 31. Ask Lean to check the three-layer comparison](cycle-31.md)\
   Lean checked 48 matrix entries at three parameter values. It rejected extending the weighted bound to the control.
+- [Cycle 32. Widen the slab to three cubes across](cycle-32.md)\
+  The same argument gives a factor of 63/64 per three layers. Reusing the width-two constant fails, and removing the weights leaves a persistent error.
