@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Yang–Mills existence and the mass gap: research notes"
+type: software
+message: "When citing a result, identify the note and the exact Git commit you used."
+authors:
+  - name: "The Million Dollar AI Studio Ltd."
+repository-code: "https://github.com/The-AGI-Studio/yang-mills-mass-gap-research-notes"

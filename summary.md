@@ -99,3 +99,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Lean recomputed the shared failing row and checked the two weighted tables, both below 0.91. Reversing the failing-row inequality was rejected.
 - [Cycle 47. Two-column block comparisons at widths five and six](cycle-47.md)\
   Every positive weighting of the tested common comparison matrix exceeds one at both widths. Changing the partition or comparison remains open.
+- [Cycle 48. Index of mathematical results](notes/README.md)\
+  The topic index links the existing notes in place and gives the scope of each result.
