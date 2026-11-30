@@ -72,3 +72,5 @@ The early cycles test what can hide slow modes in finite calculations. The later
   Lean checked 192 entries at three parameter values, the failed width-two constant and the failing control without cross-section weights.
 - [Cycle 34. Compare one plaquette with the whole section](cycle-34.md)\
   Coupling changed the local response as width grew. Independent strips kept the same local response while the whole-section influence increased.
+- [Cycle 35. Ask Lean to check local influence across widths](cycle-35.md)\
+  Lean checked the exact local increase, the larger retained fraction and the independent-strip comparison.
